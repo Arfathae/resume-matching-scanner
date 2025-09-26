@@ -21,15 +21,17 @@ class HFEmbedder:
 
     def __init__(
         self,
-        api_key_env: str = "HF_API_KEY",
+        api_key_env_primary: str = "HF_TOKEN",
+        api_key_env_fallback: str = "HF_API_KEY",
         model_id: str = "sentence-transformers/all-MiniLM-L6-v2",
         timeout_seconds: int = 20,
     ) -> None:
         self.model_id = model_id
         self.timeout_seconds = timeout_seconds
-        self.api_key = os.getenv(api_key_env)
+        # Prefer HF_TOKEN, fallback to HF_API_KEY for backward compatibility
+        self.api_key = os.getenv(api_key_env_primary) or os.getenv(api_key_env_fallback)
         if not self.api_key:
-            logger.warning("HF API key not found in environment. Embedding calls will fail.")
+            logger.warning("HF API token not found in environment (HF_TOKEN/HF_API_KEY). Embedding calls will fail.")
         self.url = f"https://api-inference.huggingface.co/pipeline/feature-extraction/{self.model_id}"
 
     def embed(self, text: str) -> np.ndarray:
