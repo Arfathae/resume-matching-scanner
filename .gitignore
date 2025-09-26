@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Envs
+.env
+.venv/
+
+# Test
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Local data backups (keep your canonical data files tracked if desired)
+*.bak
+*.tmp
+
+# IDE
+.vscode/
+.idea/

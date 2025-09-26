@@ -1,0 +1,11 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.venv
+.env
+.git
+.gitignore
+*.ipynb_checkpoints
+**/.mypy_cache
+**/.pytest_cache

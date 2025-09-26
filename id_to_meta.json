@@ -1,0 +1,546 @@
+{
+  "int_001": {
+    "id": "int_001",
+    "title": "Data Science Intern",
+    "company": "Astra Analytics",
+    "location": "bengaluru",
+    "min_education": "b.tech",
+    "skills": [
+      "data-analysis",
+      "pandas",
+      "python",
+      "sql",
+      "visualization"
+    ],
+    "stipend": "₹6000/month",
+    "start_date": "2025-09-01",
+    "expires_at": "2025-09-30T23:59:59Z",
+    "apply_link": "https://pminternship.gov/apply/int_001",
+    "description": "Work on ETL pipelines, exploratory analysis and dashboard creation for retail datasets."
+  },
+  "int_002": {
+    "id": "int_002",
+    "title": "Frontend Developer Intern",
+    "company": "UrbanApps Pvt Ltd",
+    "location": "bengaluru",
+    "min_education": "b.sc",
+    "skills": [
+      "css",
+      "html",
+      "javascript",
+      "react"
+    ],
+    "stipend": "₹5000/month",
+    "start_date": "2025-08-15",
+    "expires_at": "2025-09-10T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_002",
+    "description": "Build responsive UI components and assist with UX improvements for municipal apps."
+  },
+  "int_003": {
+    "id": "int_003",
+    "title": "Machine Learning Intern",
+    "company": "Neuron Labs",
+    "location": "bengaluru",
+    "min_education": "b.tech",
+    "skills": [
+      "data-labeling",
+      "python",
+      "tensorflow"
+    ],
+    "stipend": "₹8000/month",
+    "start_date": "2025-09-01",
+    "expires_at": "2025-09-25T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_003",
+    "description": "Prototype ML models for image classification and assist with dataset labeling."
+  },
+  "int_004": {
+    "id": "int_004",
+    "title": "Full Stack Developer Intern",
+    "company": "TechCorp Solutions",
+    "location": "mysuru",
+    "min_education": "b.tech",
+    "skills": [
+      "express",
+      "javascript",
+      "mongodb",
+      "nodejs",
+      "react"
+    ],
+    "stipend": "₹5500/month",
+    "start_date": "2025-08-01",
+    "expires_at": "2025-08-31T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_004",
+    "description": "Develop web applications using modern technologies and assist with database design."
+  },
+  "int_005": {
+    "id": "int_005",
+    "title": "Mobile App Developer Intern",
+    "company": "AppWorks Studio",
+    "location": "bengaluru",
+    "min_education": "b.tech",
+    "skills": [
+      "dart",
+      "flutter",
+      "mobile-development",
+      "ui-ux"
+    ],
+    "stipend": "₹7000/month",
+    "start_date": "2025-09-10",
+    "expires_at": "2025-10-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_005",
+    "description": "Develop cross-platform mobile applications using Flutter and assist with UI/UX design."
+  },
+  "int_006": {
+    "id": "int_006",
+    "title": "DevOps Engineer Intern",
+    "company": "CloudTech Solutions",
+    "location": "bengaluru",
+    "min_education": "b.tech",
+    "skills": [
+      "automation",
+      "aws",
+      "ci-cd",
+      "docker",
+      "kubernetes"
+    ],
+    "stipend": "₹7500/month",
+    "start_date": "2025-08-20",
+    "expires_at": "2025-09-15T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_006",
+    "description": "Assist with CI/CD pipelines, cloud infrastructure management and automation."
+  },
+  "int_007": {
+    "id": "int_007",
+    "title": "UI/UX Design Intern",
+    "company": "Design Studio Pro",
+    "location": "mysuru",
+    "min_education": "b.des",
+    "skills": [
+      "figma",
+      "prototyping",
+      "user-research",
+      "wireframing"
+    ],
+    "stipend": "₹4500/month",
+    "start_date": "2025-09-01",
+    "expires_at": "2025-09-25T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_007",
+    "description": "Create wireframes, interactive prototypes and assist with usability testing for web applications."
+  },
+  "int_008": {
+    "id": "int_008",
+    "title": "Backend Developer Intern",
+    "company": "ServerLogic Inc",
+    "location": "bengaluru",
+    "min_education": "b.tech",
+    "skills": [
+      "api-development",
+      "database",
+      "django",
+      "python",
+      "sql"
+    ],
+    "stipend": "₹6000/month",
+    "start_date": "2025-08-05",
+    "expires_at": "2025-09-05T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_008",
+    "description": "Develop REST APIs, database schemas and assist with server-side logic implementation."
+  },
+  "int_009": {
+    "id": "int_009",
+    "title": "Data Engineer Intern",
+    "company": "DataFlow Systems",
+    "location": "bengaluru",
+    "min_education": "b.tech",
+    "skills": [
+      "big-data",
+      "data-engineering",
+      "etl",
+      "python",
+      "sql"
+    ],
+    "stipend": "₹7000/month",
+    "start_date": "2025-08-10",
+    "expires_at": "2025-08-30T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_009",
+    "description": "Build data pipelines, ETL processes and assist with data warehouse optimization."
+  },
+  "int_010": {
+    "id": "int_010",
+    "title": "Cybersecurity Intern",
+    "company": "SecureNet Solutions",
+    "location": "mysuru",
+    "min_education": "b.tech",
+    "skills": [
+      "cybersecurity",
+      "penetration-testing",
+      "python",
+      "security-tools"
+    ],
+    "stipend": "₹6500/month",
+    "start_date": "2025-08-01",
+    "expires_at": "2025-09-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_010",
+    "description": "Assist with security testing, vulnerability assessment and security tool development."
+  },
+  "int_011": {
+    "id": "int_011",
+    "title": "Blockchain Developer Intern",
+    "company": "ChainTech Labs",
+    "location": "bengaluru",
+    "min_education": "b.tech",
+    "skills": [
+      "blockchain",
+      "ethereum",
+      "smart-contracts",
+      "solidity",
+      "web3"
+    ],
+    "stipend": "₹8000/month",
+    "start_date": "2025-09-01",
+    "expires_at": "2025-10-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_011",
+    "description": "Develop smart contracts, DApps and assist with blockchain infrastructure."
+  },
+  "int_012": {
+    "id": "int_012",
+    "title": "AI Research Intern",
+    "company": "IntelliTech Research",
+    "location": "bengaluru",
+    "min_education": "b.tech",
+    "skills": [
+      "ai",
+      "machine-learning",
+      "python",
+      "research",
+      "tensorflow"
+    ],
+    "stipend": "₹9000/month",
+    "start_date": "2025-09-01",
+    "expires_at": "2025-09-30T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_012",
+    "description": "Research and implement AI algorithms, assist with model training and evaluation."
+  },
+  "int_013": {
+    "id": "int_013",
+    "title": "Game Developer Intern",
+    "company": "GameStudio Pro",
+    "location": "mysuru",
+    "min_education": "b.tech",
+    "skills": [
+      "3d-modeling",
+      "c-sharp",
+      "game-design",
+      "game-development",
+      "unity"
+    ],
+    "stipend": "₹6000/month",
+    "start_date": "2025-08-15",
+    "expires_at": "2025-09-15T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_013",
+    "description": "Develop game mechanics, assist with Unity development and game testing."
+  },
+  "int_014": {
+    "id": "int_014",
+    "title": "Cloud Computing Intern",
+    "company": "CloudWorks Solutions",
+    "location": "bengaluru",
+    "min_education": "b.tech",
+    "skills": [
+      "aws",
+      "azure",
+      "cloud-computing",
+      "devops",
+      "python"
+    ],
+    "stipend": "₹7000/month",
+    "start_date": "2025-09-01",
+    "expires_at": "2025-10-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_014",
+    "description": "Assist with AWS/Azure services, cloud architecture and infrastructure management."
+  },
+  "int_015": {
+    "id": "int_015",
+    "title": "Software Testing Intern",
+    "company": "QualityTech Solutions",
+    "location": "bengaluru",
+    "min_education": "b.tech",
+    "skills": [
+      "automation",
+      "python",
+      "quality-assurance",
+      "selenium",
+      "testing"
+    ],
+    "stipend": "₹5000/month",
+    "start_date": "2025-08-20",
+    "expires_at": "2025-09-05T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_015",
+    "description": "Assist with automated testing, test case development and quality assurance processes."
+  },
+  "int_016": {
+    "id": "int_016",
+    "title": "Database Administrator Intern",
+    "company": "DataBase Pro",
+    "location": "mysuru",
+    "min_education": "b.tech",
+    "skills": [
+      "backup",
+      "database-administration",
+      "mongodb",
+      "optimization",
+      "sql"
+    ],
+    "stipend": "₹5500/month",
+    "start_date": "2025-08-10",
+    "expires_at": "2025-09-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_016",
+    "description": "Assist with database design, optimization and maintenance of SQL and NoSQL databases."
+  },
+  "int_017": {
+    "id": "int_017",
+    "title": "Network Engineer Intern",
+    "company": "NetTech Solutions",
+    "location": "bengaluru",
+    "min_education": "b.tech",
+    "skills": [
+      "cisco",
+      "configuration",
+      "networking",
+      "security",
+      "troubleshooting"
+    ],
+    "stipend": "₹6000/month",
+    "start_date": "2025-08-10",
+    "expires_at": "2025-09-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_017",
+    "description": "Assist with network configuration, troubleshooting and security implementation."
+  },
+  "int_018": {
+    "id": "int_018",
+    "title": "Web Developer Intern",
+    "company": "WebTech Solutions",
+    "location": "bengaluru",
+    "min_education": "b.tech",
+    "skills": [
+      "css",
+      "html",
+      "javascript",
+      "php",
+      "web-development"
+    ],
+    "stipend": "₹5000/month",
+    "start_date": "2025-08-10",
+    "expires_at": "2025-09-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_018",
+    "description": "Develop responsive websites, assist with frontend and backend development."
+  },
+  "int_019": {
+    "id": "int_019",
+    "title": "Data Analyst Intern",
+    "company": "Analytics Pro",
+    "location": "mysuru",
+    "min_education": "b.tech",
+    "skills": [
+      "data-analysis",
+      "excel",
+      "python",
+      "sql",
+      "visualization"
+    ],
+    "stipend": "₹4500/month",
+    "start_date": "2025-09-01",
+    "expires_at": "2025-09-30T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_019",
+    "description": "Analyze data, create reports and assist with business intelligence solutions."
+  },
+  "int_020": {
+    "id": "int_020",
+    "title": "IoT Developer Intern",
+    "company": "SmartTech Solutions",
+    "location": "bengaluru",
+    "min_education": "b.tech",
+    "skills": [
+      "arduino",
+      "embedded-systems",
+      "iot",
+      "python",
+      "sensors"
+    ],
+    "stipend": "₹6500/month",
+    "start_date": "2025-08-01",
+    "expires_at": "2025-09-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_020",
+    "description": "Develop IoT applications, work with sensors and assist with embedded systems."
+  },
+  "int_021": {
+    "id": "int_021",
+    "title": "Content & Multimedia Intern",
+    "company": "City Media House",
+    "location": "kochi",
+    "min_education": "12th",
+    "skills": [
+      "social-media",
+      "storyboarding",
+      "video-editing"
+    ],
+    "stipend": "₹3200/month",
+    "start_date": "2025-08-01",
+    "expires_at": "2025-09-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_021",
+    "description": "Support video editing, short-form content production and social channel management."
+  },
+  "int_022": {
+    "id": "int_022",
+    "title": "Public Relations Intern",
+    "company": "City Council",
+    "location": "raipur",
+    "min_education": "12th",
+    "skills": [
+      "communication",
+      "event-management",
+      "writing"
+    ],
+    "stipend": "₹2800/month",
+    "start_date": "2025-08-05",
+    "expires_at": "2025-08-30T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_022",
+    "description": "Help draft community notices, manage press lists and assist in citizen outreach events."
+  },
+  "int_023": {
+    "id": "int_023",
+    "title": "Biostatistics Intern",
+    "company": "Public Health Institute",
+    "location": "bhopal",
+    "min_education": "m.sc",
+    "skills": [
+      "data-analysis",
+      "r",
+      "statistics"
+    ],
+    "stipend": "₹6000/month",
+    "start_date": "2025-09-01",
+    "expires_at": "2025-10-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_023",
+    "description": "Analyze trial data, build summary tables and assist in statistical reporting."
+  },
+  "int_024": {
+    "id": "int_024",
+    "title": "GIS Mapping Intern",
+    "company": "GeoMaps Services",
+    "location": "shillong",
+    "min_education": "diploma",
+    "skills": [
+      "mapping",
+      "qgis",
+      "spatial-analysis"
+    ],
+    "stipend": "₹4000/month",
+    "start_date": "2025-08-10",
+    "expires_at": "2025-09-10T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_024",
+    "description": "Assist with mapping projects, digitize maps and perform spatial analysis."
+  },
+  "int_025": {
+    "id": "int_025",
+    "title": "Supply Chain Intern",
+    "company": "AgroSupply Co.",
+    "location": "indore",
+    "min_education": "bba",
+    "skills": [
+      "excel",
+      "logistics",
+      "procurement"
+    ],
+    "stipend": "₹3500/month",
+    "start_date": "2025-08-20",
+    "expires_at": "2025-09-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_025",
+    "description": "Support procurement team with vendor data, logistics coordination and inventory monitoring."
+  },
+  "int_026": {
+    "id": "int_026",
+    "title": "Speech & Language Therapy Intern",
+    "company": "Care Therapy Centre",
+    "location": "thane",
+    "min_education": "b.sc",
+    "skills": [
+      "assessment",
+      "documentation",
+      "speech-therapy"
+    ],
+    "stipend": "₹3500/month",
+    "start_date": "2025-09-01",
+    "expires_at": "2025-10-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_026",
+    "description": "Assist therapists in evaluation and therapy planning for pediatric clients."
+  },
+  "int_027": {
+    "id": "int_027",
+    "title": "Agritech Product Intern",
+    "company": "FarmTech Innovations",
+    "location": "coimbatore",
+    "min_education": "b.des",
+    "skills": [
+      "field-testing",
+      "prototyping",
+      "user-research"
+    ],
+    "stipend": "₹4000/month",
+    "start_date": "2025-08-15",
+    "expires_at": "2025-09-15T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_027",
+    "description": "Support product team with user research, prototype testing and farmer feedback collection."
+  },
+  "int_028": {
+    "id": "int_028",
+    "title": "Library Science Intern",
+    "company": "City Central Library",
+    "location": "puducherry",
+    "min_education": "12th",
+    "skills": [
+      "archiving",
+      "cataloguing",
+      "digitization"
+    ],
+    "stipend": "₹2500/month",
+    "start_date": "2025-08-05",
+    "expires_at": "2025-09-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_028",
+    "description": "Assist in cataloguing, digitization projects and community reading programs."
+  },
+  "int_029": {
+    "id": "int_029",
+    "title": "Blockchain Research Intern",
+    "company": "LedgerNext",
+    "location": "gurugram",
+    "min_education": "b.tech",
+    "skills": [
+      "crypto-primitives",
+      "ethereum",
+      "solidity"
+    ],
+    "stipend": "₹7000/month",
+    "start_date": "2025-09-01",
+    "expires_at": "2025-10-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_029",
+    "description": "Support exploratory research, prototype smart contracts and maintain research notes."
+  },
+  "int_030": {
+    "id": "int_030",
+    "title": "Public Health Data Intern",
+    "company": "District Health Office",
+    "location": "raipur",
+    "min_education": "12th",
+    "skills": [
+      "data-cleaning",
+      "excel",
+      "reporting"
+    ],
+    "stipend": "₹3000/month",
+    "start_date": "2025-08-01",
+    "expires_at": "2025-09-01T23:59:59Z",
+    "apply_link": "https://example.com/apply/int_030",
+    "description": "Aggregate health metrics, clean datasets and prepare simple trend reports for district officials."
+  }
+}
