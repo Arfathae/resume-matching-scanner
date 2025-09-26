@@ -63,31 +63,42 @@ _embedder: Optional[HFEmbedder] = None
 def _maybe_download_from_gcs() -> None:
     """If GCS_BUCKET is set, try downloading assets into local paths.
 
-    Uses anonymous access if service account default creds not present; otherwise application default creds.
-    Avoids adding GCS SDK dependency; uses `gsutil` if available.
+    Uses Google Cloud Storage client with application default credentials.
     """
     if not GCS_BUCKET:
         return
+    
+    try:
+        from google.cloud import storage
+        client = storage.Client()
+        bucket = client.bucket(GCS_BUCKET)
+    except ImportError:
+        logger.warning("google-cloud-storage not available; skipping GCS download")
+        return
+    except Exception as e:
+        logger.warning("GCS client initialization failed: %s", e)
+        return
+    
     targets = [
         (f"{GCS_PREFIX}internships.index", INDEX_PATH),
         (f"{GCS_PREFIX}embeddings.npy", EMBEDDINGS_PATH),
         (f"{GCS_PREFIX}id_mapping.json", ID_MAP_PATH),
         (f"{GCS_PREFIX}id_to_meta.json", META_PATH),
     ]
+    
     for gcs_key, local_path in targets:
         if os.path.exists(local_path):
             continue
-        src = f"gs://{GCS_BUCKET}/{gcs_key}" if gcs_key else None
-        if not src:
+        if not gcs_key:
             continue
         try:
-            logger.info("Attempting to copy %s -> %s via gsutil", src, local_path)
+            logger.info("Downloading %s -> %s", gcs_key, local_path)
             os.makedirs(os.path.dirname(local_path) or ".", exist_ok=True)
-            rc = os.system(f"gsutil cp {src} {local_path} > /dev/null 2>&1")
-            if rc != 0:
-                logger.warning("gsutil copy failed for %s", src)
-        except Exception as e:  # noqa: BLE001
-            logger.warning("GCS download failed for %s: %s", src, e)
+            blob = bucket.blob(gcs_key)
+            blob.download_to_filename(local_path)
+            logger.info("Downloaded %s", gcs_key)
+        except Exception as e:
+            logger.warning("GCS download failed for %s: %s", gcs_key, e)
 
 
 def get_embedder() -> HFEmbedder:
